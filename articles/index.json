@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-01T06:50:11+09:00",
+  "updated": "2026-12-02T06:50:59+09:00",
   "items": [
+    {"date":"2026-12-02","topic":"battery","level":"B2","title_en":"Michigan Settles With Gotion Over Abandoned Battery Plant","title_ko":"美 미시간주, 무산된 궈쉬안 배터리 공장 합의…보조금 대신 부지 넘겨받는다","path":"articles/2026/12/2026-12-02.json"},
     {"date":"2026-12-01","topic":"economy","level":"B2","title_en":"Korea's Output, Spending and Investment All Fall in October","title_ko":"10월 생산·소비·투자 '트리플 감소'…소매판매 6년여 만에 최대 낙폭","path":"articles/2026/12/2026-12-01.json"},
     {"date":"2026-11-30","topic":"battery","level":"B2","title_en":"Hyundai Turns to CATL Battery Swapping for New China SUV","title_ko":"현대차, 中 전용 소형 전기 SUV에 CATL 배터리 교환 방식 도입","path":"articles/2026/11/2026-11-30.json"},
     {"date":"2026-11-29","topic":"economy","level":"B2","title_en":"Bank of Korea Raises Rates Again as Chip Boom Lifts Growth Outlook","title_ko":"한은, 기준금리 3.25%로 인상…반도체 호황에 성장률 전망 대폭 상향","path":"articles/2026/11/2026-11-29.json"},
