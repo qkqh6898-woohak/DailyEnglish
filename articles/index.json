@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-04T06:51:17+09:00",
+  "updated": "2026-12-05T06:50:52+09:00",
   "items": [
+    {"date":"2026-12-05","topic":"battery","level":"C1","title_en":"Korean Battery Makers Lose Ground as North American Usage Nearly Halves","title_ko":"K배터리 북미 사용량 반토막…中 밖 점유율도 25.5%로 하락","path":"articles/2026/12/2026-12-05.json"},
     {"date":"2026-12-04","topic":"battery","level":"B2","title_en":"GM Reportedly Ends Production of Its Cheapest EV Early","title_ko":"GM, 3만 달러 미만 전기차 '볼트' 생산 조기 종료 보도","path":"articles/2026/12/2026-12-04.json"},
     {"date":"2026-12-03","topic":"economy","level":"B2","title_en":"Chip Boom Pushes Korea's Exports to a Monthly Record","title_ko":"11월 수출 1,216억 달러 역대 최대…반도체 비중 첫 50% 돌파","path":"articles/2026/12/2026-12-03.json"},
     {"date":"2026-12-02","topic":"battery","level":"B2","title_en":"Michigan Settles With Gotion Over Abandoned Battery Plant","title_ko":"美 미시간주, 무산된 궈쉬안 배터리 공장 합의…보조금 대신 부지 넘겨받는다","path":"articles/2026/12/2026-12-02.json"},
