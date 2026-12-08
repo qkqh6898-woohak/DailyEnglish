@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-08T06:50:57+09:00",
+  "updated": "2026-12-09T06:50:02+09:00",
   "items": [
+    {"date":"2026-12-09","topic":"battery","level":"B2","title_en":"Cyberattack Halts LG Energy Solution's Global Battery Production","title_ko":"LG엔솔, 사이버 공격에 공장 15곳 멈춰… 13곳 재가동","path":"articles/2026/12/2026-12-09.json"},
     {"date":"2026-12-08","topic":"economy","level":"B2","title_en":"Won Hits Its Strongest Level Against the Dollar in Over Two Years","title_ko":"원·달러 1,314.4원… 2024년 9월 이후 최저","path":"articles/2026/12/2026-12-08.json"},
     {"date":"2026-12-07","topic":"battery","level":"B2","title_en":"BYD Says Its Sodium-Ion Storage System Passed a Tough Fire Test","title_ko":"BYD \"나트륨이온 ESS, 대형 화재 시험 세계 첫 통과\"","path":"articles/2026/12/2026-12-07.json"},
     {"date":"2026-12-06","topic":"economy","level":"B2","title_en":"US Payrolls Unexpectedly Fall in November as Unemployment Dips","title_ko":"美 11월 일자리 6천 개 감소…실업률은 4.0%로 하락","path":"articles/2026/12/2026-12-06.json"},
