@@ -9,6 +9,12 @@
 
 > 계획과 조사 내용은 [plan.md](plan.md), [research.md](research.md)에 있습니다.
 
+## 5분 시작
+
+1. 앱 주소를 열고 **오늘**에서 기사 속 단어를 누릅니다.
+2. **☆ 저장**으로 단어장에 넣고 **복습** 탭에서 카드를 풀어 봅니다.
+3. PC에서 소스를 실행하려면 Node.js 22 이상으로 `npm run serve`를 실행하고 <http://localhost:8080/DailyEnglish/>를 엽니다. 앱 빌드나 패키지 설치 없이 시작할 수 있습니다.
+
 ---
 
 ## 1. 설치 (홈 화면에 추가)
@@ -149,6 +155,16 @@
 
 ### 폴더 구조
 
+| 경로 | 역할 |
+|---|---|
+| `index.html`, `manifest.webmanifest`, `sw.js` | 앱 시작, 홈 화면 설치, 오프라인 캐시 |
+| `js/`, `css/`, `vendor/` | 화면, 로컬 저장, 스타일, 간격 반복 라이브러리 |
+| `articles/` | 기사 목록과 날짜별 기사 |
+| `tools/`, `tests/`, `prompts/` | 기사 도구, 검사, 예약 작업 지시문 |
+
+<details>
+<summary>파일별 설명</summary>
+
 ```
 index.html            앱 진입점 (화면은 하나, 주소는 #/today 같은 해시)
 manifest.webmanifest  설치 정보 (이름, 아이콘, 색)
@@ -180,6 +196,8 @@ tests/                단위 테스트 + 화면 스모크 테스트
 prompts/              예약 작업 프롬프트와 초안 예시
 ```
 
+</details>
+
 ### 실행과 테스트
 
 ```bash
@@ -199,7 +217,7 @@ node --test tests/smoke.spec.mjs
 ```
 
 실제 브라우저(Chromium)로 앱을 열어 기사 → 단어 탭 → 저장 → 복습 → 퀴즈 → 백업 → 오프라인 → 새 버전 알림까지 확인합니다.
-`playwright` 가 설치되어 있어야 하며, 없으면 건너뜁니다. (`npm install --no-save playwright && npx playwright install chromium`)
+`playwright`가 설치되어 있어야 하며, 없으면 건너뜁니다. 설치하려면 `npm install --no-save playwright`와 `npx playwright install chromium`을 차례로 실행합니다.
 
 ### 품질 기준 (PWA 점검표)
 

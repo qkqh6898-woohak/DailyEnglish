@@ -6,3 +6,12 @@ test-results/
 playwright-report/
 .vscode/
 .idea/
+
+# ?? ???? ? OS ?? ? ?? ???
+.env*
+*.key
+*.pem
+*secret*
+*token*.txt
+desktop.ini
+coverage/
