@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-14T06:51:16+09:00",
+  "updated": "2026-12-16T06:51:30+09:00",
   "items": [
+    {"date":"2026-12-16","topic":"battery","level":"B2","title_en":"China's Monthly EV Battery Installations Top 100 GWh for the First Time","title_ko":"中 11월 전기차 배터리 탑재량 123.3GWh… 첫 100GWh 돌파","path":"articles/2026/12/2026-12-16.json"},
     {"date":"2026-12-14","topic":"battery","level":"B2","title_en":"US Opens National Security Probe Into Imported Batteries","title_ko":"美, 수입 배터리 '232조' 안보 조사 착수… 관세·쿼터 검토","path":"articles/2026/12/2026-12-14.json"},
     {"date":"2026-12-13","topic":"economy","level":"B2","title_en":"Weekly Wrap: Fed Hikes as US Core Inflation Climbs to 2.9%","title_ko":"주간 정리: 美 11월 물가 3.7%… 근원물가 2.9%로 올라","path":"articles/2026/12/2026-12-13.json"},
     {"date":"2026-12-12","topic":"battery","level":"C1","title_en":"LFP Boom Tightens China's Grip on Battery Cathode Market","title_ko":"전기차 양극재 23.8% 증가… LFP 비중 66.8%, 中 점유율 87.8%","path":"articles/2026/12/2026-12-12.json"},
