@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-19T06:51:36+09:00",
+  "updated": "2026-12-20T06:51:26+09:00",
   "items": [
+    {"date":"2026-12-20","topic":"economy","level":"B2","title_en":"Weekly Wrap: Bank of Japan Lifts Rates to 31-Year High of 1.5%","title_ko":"주간 정리: 일본은행 금리 1.5%로 인상… 31년 만에 최고","path":"articles/2026/12/2026-12-20.json"},
     {"date":"2026-12-19","topic":"battery","level":"C1","title_en":"CATL Sues the Pentagon to Shed Its 'Chinese Military Company' Label","title_ko":"CATL, 美 국방부 '중국 군사기업' 지정 취소 소송","path":"articles/2026/12/2026-12-19.json"},
     {"date":"2026-12-18","topic":"battery","level":"B2","title_en":"Four of Six EVs Get Lowest Grade in Korea's New Battery Safety Test","title_ko":"첫 '충돌 후 배터리 안전성' 평가… 전기차 6종 중 4종 최하 등급","path":"articles/2026/12/2026-12-18.json"},
     {"date":"2026-12-17","topic":"economy","level":"B2","title_en":"Korea's Job Growth Slows to Five-Month Low as Youth Employment Keeps Falling","title_ko":"11월 취업자 9만 4천 명 증가… 5개월 만에 최소, 청년 49개월째 감소","path":"articles/2026/12/2026-12-17.json"},
