@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-22T06:50:49+09:00",
+  "updated": "2026-12-23T06:51:32+09:00",
   "items": [
+    {"date":"2026-12-23","topic":"battery","level":"B2","title_en":"Porsche's Former Battery Plant to Make Sodium-Ion Cells","title_ko":"포르쉐 옛 배터리 공장, 나트륨이온 셀 공장으로 재탄생","path":"articles/2026/12/2026-12-23.json"},
     {"date":"2026-12-22","topic":"economy","level":"B2","title_en":"Korea's Exports Hit Another Record in First 20 Days of December","title_ko":"12월 1~20일 수출 789억 달러 역대 최대… 반도체 비중 49.8%","path":"articles/2026/12/2026-12-22.json"},
     {"date":"2026-12-21","topic":"battery","level":"B2","title_en":"BYD's Battery Technology Powers a New $130 Million Plant in Vietnam","title_ko":"BYD 배터리 기술로 베트남에 1억3천만 달러 공장 준공","path":"articles/2026/12/2026-12-21.json"},
     {"date":"2026-12-20","topic":"economy","level":"B2","title_en":"Weekly Wrap: Bank of Japan Lifts Rates to 31-Year High of 1.5%","title_ko":"주간 정리: 일본은행 금리 1.5%로 인상… 31년 만에 최고","path":"articles/2026/12/2026-12-20.json"},
