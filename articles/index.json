@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-24T06:50:58+09:00",
+  "updated": "2026-12-25T06:51:22+09:00",
   "items": [
+    {"date":"2026-12-25","topic":"battery","level":"B2","title_en":"Toyota Says Its All-Solid-State Batteries Are Still on Track for 2027–2028","title_ko":"도요타 \"전고체 배터리 2027~2028년 출시 순항\"","path":"articles/2026/12/2026-12-25.json"},
     {"date":"2026-12-24","topic":"economy","level":"B2","title_en":"Korea Forecasts 3.9% Growth for 2027, Strongest Since 2021","title_ko":"정부, 내년 성장률 3.9% 전망… 2021년 이후 최고","path":"articles/2026/12/2026-12-24.json"},
     {"date":"2026-12-23","topic":"battery","level":"B2","title_en":"Porsche's Former Battery Plant to Make Sodium-Ion Cells","title_ko":"포르쉐 옛 배터리 공장, 나트륨이온 셀 공장으로 재탄생","path":"articles/2026/12/2026-12-23.json"},
     {"date":"2026-12-22","topic":"economy","level":"B2","title_en":"Korea's Exports Hit Another Record in First 20 Days of December","title_ko":"12월 1~20일 수출 789억 달러 역대 최대… 반도체 비중 49.8%","path":"articles/2026/12/2026-12-22.json"},
