@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-28T06:51:16+09:00",
+  "updated": "2026-12-29T06:51:25+09:00",
   "items": [
+    {"date":"2026-12-29","topic":"economy","level":"B2","title_en":"Korea's Restaurants and Bars Fall Below Pandemic-Era Levels","title_ko":"식당·술집 5년 새 2만 9천 곳 감소… 코로나 때보다 줄었다","path":"articles/2026/12/2026-12-29.json"},
     {"date":"2026-12-28","topic":"battery","level":"B2","title_en":"Korea's Battery Makers Close a Year of Pivoting From EVs to Energy Storage","title_ko":"2026 K배터리 결산: 전기차 부진, ESS로 활로","path":"articles/2026/12/2026-12-28.json"},
     {"date":"2026-12-27","topic":"economy","level":"B2","title_en":"Weekly Wrap: US-China Trade Truce Extended to July 2027","title_ko":"주간 정리: 美·中 무역 휴전 2027년 7월까지 연장","path":"articles/2026/12/2026-12-27.json"},
     {"date":"2026-12-26","topic":"battery","level":"C1","title_en":"NIO and CATL Make Large Cylindrical Cells Their Next Priority","title_ko":"니오·CATL, 대형 원통형 배터리로 협력 확대","path":"articles/2026/12/2026-12-26.json"},
