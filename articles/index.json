@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-30T06:51:14+09:00",
+  "updated": "2026-12-31T06:52:09+09:00",
   "items": [
+    {"date":"2026-12-31","topic":"economy","level":"B2","title_en":"Korea's Output Rebounds in November, but Shoppers Pull Back","title_ko":"11월 산업생산 0.6% 반등… 소매판매·설비투자는 두 달째 감소","path":"articles/2026/12/2026-12-31.json"},
     {"date":"2026-12-30","topic":"battery","level":"B2","title_en":"Switching to LFP Could Cut EV Battery Costs by 29%, Study Finds","title_ko":"\"LFP로 바꾸면 배터리 원가 29% ↓\"… 전기차, 휘발유차보다 싸질 수도","path":"articles/2026/12/2026-12-30.json"},
     {"date":"2026-12-29","topic":"economy","level":"B2","title_en":"Korea's Restaurants and Bars Fall Below Pandemic-Era Levels","title_ko":"식당·술집 5년 새 2만 9천 곳 감소… 코로나 때보다 줄었다","path":"articles/2026/12/2026-12-29.json"},
     {"date":"2026-12-28","topic":"battery","level":"B2","title_en":"Korea's Battery Makers Close a Year of Pivoting From EVs to Energy Storage","title_ko":"2026 K배터리 결산: 전기차 부진, ESS로 활로","path":"articles/2026/12/2026-12-28.json"},
