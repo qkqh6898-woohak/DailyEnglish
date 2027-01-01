@@ -1,6 +1,7 @@
 {
-  "updated": "2027-01-01T06:51:23+09:00",
+  "updated": "2027-01-02T06:51:21+09:00",
   "items": [
+    {"date":"2027-01-02","topic":"battery","level":"C1","title_en":"BYD's Sales Stall at 4.6 Million as Overseas Growth Offsets a Slide at Home","title_ko":"BYD 2026년 판매 460만 대로 제자리… 해외 76.5% 급증이 내수 부진 메워","path":"articles/2027/01/2027-01-02.json"},
     {"date":"2027-01-01","topic":"battery","level":"B2","title_en":"Samsung SDI to Take Full Control of Its US Battery Venture with Stellantis","title_ko":"삼성SDI, 스텔란티스 美 배터리 합작사 지분 49% 1조 800억 원에 인수","path":"articles/2027/01/2027-01-01.json"},
     {"date":"2026-12-31","topic":"economy","level":"B2","title_en":"Korea's Output Rebounds in November, but Shoppers Pull Back","title_ko":"11월 산업생산 0.6% 반등… 소매판매·설비투자는 두 달째 감소","path":"articles/2026/12/2026-12-31.json"},
     {"date":"2026-12-30","topic":"battery","level":"B2","title_en":"Switching to LFP Could Cut EV Battery Costs by 29%, Study Finds","title_ko":"\"LFP로 바꾸면 배터리 원가 29% ↓\"… 전기차, 휘발유차보다 싸질 수도","path":"articles/2026/12/2026-12-30.json"},
